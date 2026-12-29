@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Raw Dataverse dataset (downloaded via scripts/download_data.py)
+fov_ec_runtime/02_实验代码/公共文件/基础工程/02_原始数据/Saul_traj.txt
+fov_ec_runtime/02_实验代码/公共文件/基础工程/02_原始数据/Saul_Motility_Results.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

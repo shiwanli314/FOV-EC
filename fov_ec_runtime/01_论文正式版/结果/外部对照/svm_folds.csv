@@ -1,0 +1,16 @@
+holdout,training_boars,n_train_tracks,n_prefix,n_pred
+balder|berthrand,emperador|heimdall|loki,12061,51660,427
+balder|emperador,berthrand|heimdall|loki,11903,51739,330
+balder|heimdall,berthrand|emperador|loki,13005,56401,171
+balder|loki,berthrand|emperador|heimdall,9120,40459,138
+berthrand|emperador,balder|heimdall|loki,13229,56954,645
+berthrand|heimdall,balder|emperador|loki,14331,61616,486
+berthrand|loki,balder|emperador|heimdall,10446,45674,453
+emperador|heimdall,balder|berthrand|loki,14173,61695,389
+emperador|loki,balder|berthrand|heimdall,10288,45753,356
+heimdall|loki,balder|berthrand|emperador,11390,50415,197
+balder,berthrand|emperador|heimdall|loki,15363,66753,4628
+berthrand,balder|emperador|heimdall|loki,16689,71968,3302
+emperador,balder|berthrand|heimdall|loki,16531,72047,3460
+heimdall,balder|berthrand|emperador|loki,17633,76709,2358
+loki,balder|berthrand|emperador|heimdall,13748,60767,6243

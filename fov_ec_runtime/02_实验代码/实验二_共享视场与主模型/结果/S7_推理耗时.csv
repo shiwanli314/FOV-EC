@@ -1,0 +1,20 @@
+﻿Section,Key,Label,Count,MeanTracks,MaxTracks,Mean_ms,Median_ms,P95_ms,P99_ms,Max_ms,Pct_le_150ms,Pct_le_250ms,Note
+A_CKPT,ckpt_all,All executed checkpoints (pooled),746,61.93,435,62.5764,54.9812,111.2413,171.833,249.8473,97.99,100.0,"CPU=AMD Ryzen 7 7735H with Radeon Graphics (1 thread, no GPU); RAM=16 GB; OS=Windows 11; Python 3.14.2, NumPy 2.4.1, SciPy 1.17.0, sklearn 1.8.0, PyTorch 2.10.0+cpu; max|diff|=1.27e-07"
+A_CKPT,ckpt_prefix,  Three-branch prefix inference,746,61.93,435,62.4741,54.8729,111.0804,171.723,249.6704,97.99,100.0,
+A_CKPT,ckpt_select,  Dual-budget scheduler & gate,746,61.93,435,0.1023,0.0984,0.1581,0.1794,0.2075,100.0,100.0,
+A_WINDOW,w_31,Checkpoint w = 31,275,73.17,435,66.7678,53.7012,131.577,208.9426,249.8473,96.36,100.0,
+A_WINDOW,w_46,Checkpoint w = 46,189,71.59,279,67.2753,61.0337,121.7524,171.6906,187.0805,97.35,100.0,
+A_WINDOW,w_61,Checkpoint w = 61,139,53.74,161,59.6847,57.7316,96.3212,111.9923,114.8804,100.0,100.0,
+A_WINDOW,w_76,Checkpoint w = 76,85,40.02,89,53.3676,52.1811,75.1255,80.6056,81.8805,100.0,100.0,
+A_WINDOW,w_91,Checkpoint w = 91 (incl. 106 gate),58,28.86,61,47.8169,46.9917,61.8449,63.6336,63.9406,100.0,100.0,
+B_FIELD,field_ckpt_mean,Field-level mean checkpoint,275,73.17,435,57.4697,52.0723,93.8835,124.2011,133.3939,100.0,100.0,
+B_FIELD,field_ckpt_max,Field-level worst checkpoint,275,73.17,435,66.8562,53.7012,131.577,208.9426,249.8473,96.36,100.0,
+B_FIELD,field_ckpt_sum,Acquisition-loop checkpoint sum,275,73.17,435,169.7526,133.9947,422.8346,616.7048,666.9697,54.18,77.45,
+B_FIELD,field_terminal,Post-acquisition terminal scoring (Stages 1–4),275,73.17,435,166.2979,134.8094,425.096,570.9869,612.5118,54.55,79.27,
+B_STAGE,stage1,"  Stage 1 (calibration, residual, duration, joint)",275,73.17,435,31.1052,27.9403,61.3342,83.298,96.2973,100.0,100.0,
+B_STAGE,interrupt,  Interruption compensation (<91),275,73.17,435,43.2577,27.5934,142.1034,176.8451,209.6305,96.0,100.0,
+B_STAGE,stage2,"  Stage 2 (continuity, forecaster, conv)",275,73.17,435,50.312,45.8889,107.2617,141.4352,170.1635,99.27,100.0,
+B_STAGE,stage3,"  Stage 3 (competing risk, 106-pt branch)",275,73.17,435,21.5527,16.0563,67.0984,74.7511,78.8994,100.0,100.0,
+B_STAGE,stage4,"  Stage 4 (spatial life, final revision, mid-exit)",275,73.17,435,20.0703,13.7077,49.2222,88.7842,119.7556,100.0,100.0,
+B_FIELD,field_total,End-to-end field compute total,275,73.17,435,336.0506,266.6564,844.3746,1187.6917,1273.1425,30.91,47.64,4.593 ms/track total; 2.320 ms/track checkpoints
+B_FIELD,field_ingest,Frame buffer ingestion (reference),275,73.17,435,2.1324,1.3535,6.3505,10.7198,12.3437,100.0,100.0,

@@ -1,0 +1,7 @@
+﻿cohort,Method,Source,near,n,positive,FN,rate
+main,Proposed,sensitivity,False,5467,620,37,0.05967741935483871
+main,Proposed,sensitivity,True,587,278,70,0.2517985611510791
+valid,Proposed,sensitivity,False,18409,1345,61,0.04535315985130112
+valid,Proposed,sensitivity,True,1582,701,138,0.1968616262482168
+short,Proposed,sensitivity,False,6957,249,3,0.01204819277108434
+short,Proposed,sensitivity,True,442,174,33,0.1896551724137931
